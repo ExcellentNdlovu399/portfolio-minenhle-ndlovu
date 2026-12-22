@@ -1,31 +1,68 @@
-# Minenhle Ndlovu | Cinematic Black & Ice Blue portfolio
 
-A recruiter-oriented static portfolio with light/dark themes, responsive layout, project case-study pages, skills, credentials, education, learning roadmap, engineering notes and contact.
+# Minenhle Ndlovu — Developer Portfolio
 
-## Run
-Open index.html directly or run `python -m http.server 8000` and open http://localhost:8000. No framework, dependencies or build step.
+Personal portfolio showcasing my software engineering projects, technical skills, academic background, professional certifications and cloud engineering journey.
 
-## Publish
-Copy the files in this ZIP into the root of your portfolio-minenhle-ndlovu GitHub repository. Commit and push, then check Settings > Pages for your deployed branch and root directory.
+## Live Portfolio
 
-## Important content notes
-- Only LabSphere and UFS StayConnect appear as featured projects.
-- Actual LabSphere 4.0 and StayConnect web/Android screenshots are included. LabSphere displays sample workspace data.
-- The public CV is updated to classify Java under native Android development. No private referee contact details.
-- AZ-900 and FNB are earned; AZ-104 is preparation only.
-- Confirm your degree completion status, public availability, profile photo, credential URL and repository links before deploying. The public repository links are based on your screenshot; the web search service could not independently load them.
-- The contact form opens a prefilled email draft, not a backend submission.
-- The technical notes are draft educational text for your review and adaptation; no external publication is implied.
-- No invented employers, endorsements, user counts, skill percentages or production deployment claims.
+🌐 [Visit my portfolio](https://excellentndlovu399.github.io/portfolio-minenhle-ndlovu/)
 
-## Research-based design decisions
-See DESIGN_RESEARCH.md for award-recognized and widely referenced examples, with the original principles applied in a visually distinct interface.
+## About Me
 
-## Design & accessibility
-Default cinematic midnight black and ice-blue palette with a real portrait background and optional light mode. Local DM Sans and Manrope fonts include OFL licenses. Headings scale modestly, body copy is 15–17px, common buttons and form controls are at least 44px tall. Includes keyboard focus, semantic sections, alt text, reduced motion and readable link labels. Full WCAG conformance and live visual rendering have not been verified.
+I have an academic background in Computer Science and Chemistry at the University of the Free State. My interests include software engineering, cloud computing, DevOps, artificial intelligence and scientific technology.
 
-## Portrait and motion
-The hero uses the new supplied close-up portrait with CSS blending. The spinning canvas, floating orbs and pause button have been removed. Scroll reveals and hover transitions remain, with reduced-motion support.
+I am Microsoft Azure Fundamentals (AZ-900) certified and currently preparing for AZ-104.
 
-## Scroll experience and showcases
-The selected Cinematic visual concept is implemented as a full-width portrait hero and image-led project showcase. StayConnect combines its actual web and Android screenshots in one desktop-and-phone presentation using responsive HTML/CSS, so screenshots are not fabricated or altered. Cards and sections reveal again as they enter the viewport, and a floating contact button appears away from the hero/contact section. Interactive elements remain keyboard accessible. Scroll motion is disabled by the reduced-motion preference.
+## Featured Projects
+
+### LabSphere
+
+A multi-tenant laboratory and research management platform featuring research workflows, role-based authorization, organisation-level data isolation and AI integration.
+
+**Technologies:** C#, ASP.NET Core, Entity Framework Core, SQL Server and AI APIs.
+
+[View source code](https://github.com/ExcellentNdlovu399/LabSphere)
+
+### UFS StayConnect
+
+An integrated web and native Android application designed around university accommodation management, resident services and estate-related charges.
+
+**Technologies:** C#, ASP.NET Core 9, Entity Framework Core, SQL Server and Java for Android.
+
+[View source code](https://github.com/ExcellentNdlovu399/UFS-StayConnect-Web)
+
+## Portfolio Features
+
+- Responsive desktop and mobile layouts
+- Dark and light themes
+- Interactive navigation and scroll progress indicator
+- Scroll reveal animations
+- Detailed project case studies
+- Professional certifications and education
+- Downloadable CV
+- Accessibility and reduced-motion support
+- Email-based contact functionality
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+- GitHub Pages
+
+## Running Locally
+
+Clone the repository and open `index.html` in your browser, or start a local HTTP server using `python -m http.server 8000`.
+
+No additional dependencies or build steps are required.
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/minenhle-ndlovu-57b0413a2)
+- [GitHub](https://github.com/ExcellentNdlovu399)
+- [Portfolio](https://excellentndlovu399.github.io/portfolio-minenhle-ndlovu/)
+
+---
+
+Designed and developed by Minenhle Excellent Ndlovu.
